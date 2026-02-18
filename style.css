@@ -1,0 +1,42 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+.container{
+    height:100vh;
+    width:70%;
+}
+.main{
+    display: flex;
+    justify-content:space-evenly;
+    margin-bottom: 20px;
+}
+.logo img{
+    width: 100px;
+    height: 100px;
+}
+.head{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.intro{
+    margin-left: 100px;
+    margin-bottom: 10px;
+}
+.table {
+   margin-left: 100px;
+}
+.RESULT{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+table .tbody{
+    border: none;
+    border:1px solid white;
+   
+}
